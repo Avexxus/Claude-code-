@@ -72,3 +72,16 @@ Partly rejected. "Five came in" does not sum: the party is five, and Ysvet and O
 
 **23. audit · Ysvet "does not cross the sill herself."**
 Rejected (the draft follows the cards and brief). Read literally the audit line conflicts with the audit's own "she goes with them" and the brief's "she leaves with them." The draft sends her out after the price is paid, which is the cost the brief asks for. Flagged as unsure in the ledger.
+
+---
+
+## draft_v6 (2026-12-01): rebuttals
+
+**R-v6-1. DIGEST Weakest 4 · Eli's voice ("She's got him sorted", "I'll open it. You'll see" read as the writer telling us he is naive).**
+Rejected in part. Both lines are kept as written. Patrick ruled on Eli's softness on 2026-11-21 (BANK): "Eli isnt meant to read as cold and detatched… So the softness is the point." The same ruling says to flag the softness only when it breaks the pressure or makes the others vanish. Neither line does either. "She's got him sorted" is Eli's blindness about the woman, shown while the cough is still going, and it is the gap the 2026-11-18 ruling asks for. "I'll open it. You'll see" is the P8-05 promise that the scene pays on the gate. Cutting it would remove the promise, and the payoff would be a surprise with no setup. The line "Like a nurse" is kept for the same reason.
+
+**R-v6-2. Card POV (cards.md: Teo for scenes 2 and 5, Seffa for 4, Ysvet for 6 and 7).**
+Not taken. This is a superseded card rule, not a finding. R-021 (the v3 ledger) gives the book one POV break, and Eli is close POV throughout. The draft keeps Eli's eyes in every scene, so the scenes the cards gave to others are seen from outside them. Logged in `fix_log_v6.md` (reader note 5) and in the ledger, point 7.
+
+**R-v6-3. Count rules (DIGEST Weakest 1).**
+Taken, not rejected. The lintel scene defines read, count and blank once, concretely. The gate and grille rules keep the v5 wording, which was already set by fix 3 of `fix_log_v5.md`. One point stays open: the cards say the grille "reads a gift as given," and the fix says it takes names and no gifts. The draft keeps the fix. Logged in the ledger, point 4.
