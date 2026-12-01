@@ -28,13 +28,13 @@ At the ladder Eli had his good hand on the first rung when Teo's shoulder came i
 
 "Teo."
 
-Teo took the first rung himself, one-handed, the coat flaring out behind him. He did not look up.
+Teo took the first rung himself, one-handed, the coat flaring out behind him. He never looked up.
 
 "I was going," said Eli.
 
 "Go after."
 
-If the rungs held for Teo they would hold for Eli. If they didn't, he could put his reach under the ladder and hold the whole thing up for the rest of them. He did not say so.
+If the rungs held for Teo they would hold for Eli. If they didn't, he could put his reach under the ladder and hold the whole thing up for the rest of them. He kept that to himself.
 
 Down the pit wall the ladder ran in a long iron zigzag. Eli held it with the good hand. The bad one would not close on the rail. It stayed partway, the fingers bent in, and he pressed it against his side so it could not catch on anything.
 
@@ -50,13 +50,13 @@ Back came the hand. He turned it over and looked at the palm, and at the back of
 
 Beside him at the threshold the frost stopped on Eli's face.
 
-It did not melt. There was simply no frost there. The cold lay on his left side, where the lane was. On his right the air was close and warm and smelled of wet stone and lye, with something sweet under the lye. He stood on the step with one foot in each. The cold stayed on the left. The warm stayed on the right. Neither of them moved over.
+It never melted. There was simply no frost there. The cold lay on his left side, where the lane was. On his right the air was close and warm and smelled of wet stone and lye, with something sweet under the lye. He stood on the step with one foot in each. The cold stayed on the left. The warm stayed on the right. Neither of them moved over.
 
 Behind him the rim was still there, the top of the ladder and the grey sky with the red in it. The horn was up on its bracket. Its hiss had stopped.
 
 "He'll ring," Eli said.
 
-He said it once, to keep himself walking. Teo did not turn round.
+He said it once, to keep himself walking. Teo's back stayed to him.
 
 Through first went Teo, with his good arm out in front of him. Seffa came after, the pot knocking her hip. The tall boy went next, holding his arm, and Doc came behind him with his eyes on the back of the boy's neck. Eli was last. The rock edges of the seam were drawing in on either side, slow, like a mouth closing. He stepped in while it was closing.
 
@@ -72,7 +72,7 @@ Square capitals ran across the lintel. Eli read them aloud, which was what he di
 
 Smaller, under it, in the same square hand: CROSS ONLY WHEN READ.
 
-The room did not laugh with him. He stopped on his own.
+The room would not laugh with him. He stopped on his own.
 
 Under the rule a band of names ran along the stone, cut small, a dozen to a row, each with a notch beside it. Teo's lips moved along it.
 
@@ -92,7 +92,7 @@ Eli had found the pencil's string and was drawing the pencil up toward the page.
 
 "It's tied short because it's a table." He let go. The pencil swung back on its string and tapped the page once, and the sound was very small.
 
-Past the table the tall boy had not come further. He was looking at the groove with the bad arm against his chest, bored and stiff, with an edge under it he did not bother to hide.
+Past the table the tall boy had not come further. He was looking at the groove with the bad arm against his chest, bored and stiff, with an edge under it he never bothered to hide.
 
 "Rule's for slow ones," he said.
 
@@ -102,17 +102,17 @@ Past the table the tall boy had not come further. He was looking at the groove w
 
 "Stand, love. I mean it."
 
-"You said." He did not look at her. "You said that before."
+"You said." He looked anywhere but at her. "You said that before."
 
 He stepped over the groove. Eli saw the first foot go over the edge and the second come up after, and the boy was past the line with one arm out, quick as he had been at the bar.
 
 Nothing had read him.
 
-The stone did not come up. It made a click, small and dry. The top joint of the boy's right little finger came away clean and dropped into the groove and lay there, pale and shut, for the length of a breath. Then it was gone from the groove, and Eli did not see where.
+The stone did not come up. It made a click, small and dry. The top joint of the boy's right little finger came away clean and dropped into the groove and lay there, pale and shut, for the length of a breath. Then it was gone from the groove, and Eli never saw where.
 
 The boy held the hand in against his chest and made no sound. He looked down at it. "I was quick," he said.
 
-Doc came across and stood over him and did not touch the hand.
+Doc came across and stood over him and left the hand alone.
 
 "I've no bottle left," he said. "Keep it clean and keep it still."
 
@@ -132,7 +132,7 @@ Teo read the small line again, the way he'd read a bill. He read it twice.
 
 Eli's mouth opened on nothing. His good hand went to the back of his neck.
 
-Seffa had the boy by the good arm above the elbow. She did not pull him out of the groove or push him in. She held him on the near side of the line, the bleeding hand against his chest and his face gone the colour of the stone. "You'll stand," she said. "Where I can see you. Till it lets us."
+Seffa had the boy by the good arm above the elbow. She neither pulled him out of the groove nor pushed him in. She held him on the near side of the line, the bleeding hand against his chest and his face gone the colour of the stone. "You'll stand," she said. "Where I can see you. Till it lets us."
 
 "You said."
 
@@ -140,7 +140,7 @@ Seffa had the boy by the good arm above the elbow. She did not pull him out of t
 
 For a long time she held him. Eli talked in a low voice about the lintel, and what it might have meant if they'd been slower on the stair. Doc took his coat off and folded it under the table leg. It stayed folded.
 
-"You're a saint, Doc," Eli said. Doc did not answer, and Eli took the silence for modesty.
+"You're a saint, Doc," Eli said. Doc gave no answer, and Eli took the silence for modesty.
 
 A small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
 
@@ -164,19 +164,19 @@ The pillar was in front of them. Same tallies. A scratch on its left side had be
 
 "It's back at ten."
 
-Seffa did not wait to be told. She ran three strides, hard and short. The floor took three back. The tall boy stopped dead in the middle of the corridor, and the corridor stopped with him, plain and silent.
+Seffa would not wait to be told. She ran three strides, hard and short. The floor took three back. The tall boy stopped dead in the middle of the corridor, and the corridor stopped with him, plain and silent.
 
 "Don't stop," Doc said. "You'll read yourself."
 
 "It takes back what it sees," said Teo. "Every step we look at. It takes one back." He was looking at the dust under Seffa's boots. "Look at the floor."
 
-So they went the last forty strides with their faces down. Eli watched his boots and the boots in front and the grey lines in the stone, and did not look up at the light. The gate came nearer one step at a time, and did not go back. He had not known how much of his walking was looking.
+So they went the last forty strides with their faces down. Eli watched his boots and the boots in front and the grey lines in the stone, and kept his eyes off the light. The gate came nearer one step at a time, and did not go back. He had not known how much of his walking was looking.
 
 Two men tall, the gate, its bars as thick as a wrist. The plate was set into the iron at the height of a man's chest, and the letters were square and deep.
 
 GIVEN, NOT TAKEN.
 
-Doc tried the hinge with the point of his knife. It did not move. Seffa got her fingers round two bars and pulled, her whole back in it. The gate rang once and held. The tall boy had no lever. He stood at the bars with his arm against his chest and looked through at the light.
+Doc tried the hinge with the point of his knife. It stayed put. Seffa got her fingers round two bars and pulled, her whole back in it. The gate rang once and held. The tall boy had no lever. He stood at the bars with his arm against his chest and looked through at the light.
 
 "It says given," said Eli. "Nobody's given it anything."
 
@@ -202,7 +202,7 @@ On the fourth push his hand came open by itself and the edges went out of his gr
 
 "There," said Eli. "I said."
 
-His hand stayed shut on the plate. It did not shut the way a hand shuts. It locked, knuckle to knuckle, the fingers drawn into the palm and the palm gone white. When he pulled, only the wrist moved.
+His hand stayed shut on the plate. It shut wrong, not the way a hand shuts. It locked, knuckle to knuckle, the fingers drawn into the palm and the palm gone white. When he pulled, only the wrist moved.
 
 Something warm ran over his lip. He tasted it before he saw it. A drop fell from his chin and spattered on the plate. He sat down on the wrong side of the pillar and was sick between his knees.
 
@@ -234,9 +234,9 @@ Seffa put the pot down on the flags and knelt by the boy. He had sat down on the
 
 "Dirt," she said. "Not a thread."
 
-What a thread was, Eli did not know. He nodded as if he did.
+What a thread was, Eli had no idea. He nodded as if he did.
 
-She folded her good wool sleeve round the finger and tied it off with her teeth. She knotted the rag back on his forearm. When she stood up she left the pot where it was, with the lid tied to its strap, and did not look at it. Eli said she was the best of them at tying things up and carrying them. The landing did not look up.
+She folded her good wool sleeve round the finger and tied it off with her teeth. She knotted the rag back on his forearm. When she stood up she left the pot where it was, with the lid tied to its strap, and looked elsewhere. Eli said she was the best of them at tying things up and carrying them. The landing kept still.
 
 "Someone's reading," said Eli. He was already at the lower mouth with his face turned toward the voices. "They'll know the way out."
 
@@ -266,19 +266,19 @@ Nothing came back from the rail.
 
 The lower gallery ended at a cell wider than the count-house. Its grille was set at the height of Teo's chest. The far wall was the wall of names, thirty columns and a blank at the foot of one. On the upper rail a second grille gave onto the same cell. Eli could see the boy's head through it, and Seffa's shoulder against the bars.
 
-Lamps in the wall slots had dimmed while they came down the gallery and had come up again. Doc said it was night. Eli did not argue.
+Lamps in the wall slots had dimmed while they came down the gallery and had come up again. Doc said it was night. Eli let that stand.
 
-On a sack in the middle of the floor the old man sat with his knees drawn up. He was coughing. It was a wet dragging cough that did not stop when it should have, and his whole chest went with it. The gum behind his lips was pale and shining, with four teeth loose in it.
+On a sack in the middle of the floor the old man sat with his knees drawn up. He was coughing. It was a wet dragging cough that would not stop when it should have, and his whole chest went with it. The gum behind his lips was pale and shining, with four teeth loose in it.
 
 A woman knelt beside him with her palm on his chest. She was thin to the bone, and her hair was tied back with a strip of something. She was not coughing. Her eyes opened, and they were silver in the dark.
 
 "Don't put a hand on the grille," she said, up to the rail. She said it without any lift in it.
 
-The iron rang over him. Seffa's hand had been on the upper grille, and it came off slow. There was a line of grey across her palm where the iron had been.
+The iron rang over him. Seffa's hand had been on the upper grille, and it came off slow.
 
 "Five," the woman said, to the old man's chest, between breaths. "You had a pot."
 
-He did not answer that.
+He said nothing to that.
 
 "We're—" said Eli.
 
@@ -288,11 +288,11 @@ She gave no name and asked for none. Doc had come close to the bars, his hand al
 
 "Stand back from the grille," she said.
 
-Doc did not move. She looked at his hand.
+Doc stayed where he was. She looked at his hand. The iron takes only what a hand is giving through it, and Doc's was giving nothing.
 
 "Sitter," she said. "You sit with them and take something off the top, and call it a kindness."
 
-Doc's hand came back through the bars and went into his pocket. He went and stood against the wall with his face shut like a door. Eli heard the word and did not ask what it cost.
+Doc's hand came back through the bars and went into his pocket. He went and stood against the wall with his face shut like a door. Eli heard the word and never asked what it cost.
 
 A cough came up from low in the old man and his knees pulled higher. She laid her palm on his chest over the shirt and shut her eyes. Eli watched her cheeks go in. He watched her throat move once and her mouth shut on it. She turned her face into her sleeve and coughed, hard, one time.
 
@@ -316,7 +316,7 @@ A line went through the first cut, in the oldest hand on the wall. Beside it, in
 
 "Not one of the thirty," she said. "Nobody counts him. He's on the wall because someone cut him."
 
-"Thirty what?" said Eli. She did not say.
+"Thirty what?" said Eli. She let that lie.
 
 He had hold of the bars. "Right," he said. "Let's get them open, and we'll—"
 
@@ -328,11 +328,11 @@ Over the grille the lintel was cut in the same square hand. She read it out with
 
 "It takes names." She said it once. "It takes no gifts. Your reach was given to the gate. The gate isn't this."
 
-Eli opened his mouth to argue, and did not. He put the bad hand on the lintel stone and pushed. The reach went out of him into the stone. The iron took the grip and held it, and gave nothing back. The hand shook, and a thin line of red came out of Eli's nose and ran to his lip, and he did not wipe it.
+Eli opened his mouth to argue, and shut it again. He put the bad hand on the lintel stone and pushed. The reach went out of him into the stone. The iron took the grip and held it, and gave nothing back. The hand shook, and a thin line of red came out of Eli's nose and ran to his lip, and he let it run.
 
 "Try again," she said.
 
-He tried again. The bars did not give. He stood with his forehead against the iron, breathing through his mouth. She looked at the bars in front of her face and tapped the knuckle of her left forefinger once against one of them.
+He tried again. The bars held. He stood with his forehead against the iron, breathing through his mouth. She looked at the bars in front of her face and tapped the knuckle of her left forefinger once against one of them.
 
 "Jon would have said—" Eli began.
 
@@ -356,7 +356,7 @@ All the while the old man hummed. He did it when the cough let him, low, the tun
 
 Out of the back wall at the ledger came the counter.
 
-The wall did not part. The cut names went into the rock, column by column, and something came out of the place where they had been. It was a frame, the shape of a standing desk that someone had folded wrong. It had too many joints. The arms were folded at the wrong elbows, and one doubled back on itself so the hand sat at the shoulder. The face was set sideways in the chest, at the height of the grille. The skin was tally paper, ruled in pencil-grey, and the lines were the count.
+The wall gave no crack. The cut names went into the rock, column by column, and something came out of the place where they had been. It was a frame, the shape of a standing desk that someone had folded wrong. It had too many joints. The arms were folded at the wrong elbows, and one doubled back on itself so the hand sat at the shoulder. The face was set sideways in the chest, at the height of the grille. The skin was tally paper, ruled in pencil-grey, and the lines were the count.
 
 It was taller in the cell than the door would have let it be, if there had been a door.
 
@@ -366,7 +366,7 @@ The count began. It came out of the chest in a voice made of many voices, each o
 
 Living first, it read. It read Teo's name back to him off the lintel, and then it read his right hand. Teo's first finger lifted off the bar and set back down. He looked at it as if somebody else had done it.
 
-Next the boy's name, and Seffa's from the upper grille, and Doc's. It read Eli's, and did not hurry over it. Eli heard his own name said in a hundred late voices and had to look at the floor.
+Next the boy's name, and Seffa's from the upper grille, and Doc's. It read Eli's, and never hurried over it. Eli heard his own name said in a hundred late voices and had to look at the floor.
 
 Then the old man's teeth.
 
@@ -374,7 +374,7 @@ Four came out of the gum at once, and they were on its cord before he could shut
 
 Down the column the count went on, past the last cut name, to the smooth stone at the foot of it, the width of a name. The counter stopped there. Its face turned round in its chest and looked at the stone, and it did not read.
 
-"Where does it run," said Teo, through the bars. He did not make it sound like a question.
+"Where does it run," said Teo, through the bars. He made no question of it.
 
 "Before the blank," she said. "Across the groove, before it reads the last one. Cross it and it starts over from the top, with the one who crossed first."
 
@@ -390,17 +390,17 @@ Teo looked at the old man. The old man had his eyes shut and his palm on his own
 
 "You can't," she said, to the bars.
 
-The old man's hand had come off his chest. It lay open on the sack, a hand's width from the bars. With his right foot over the line, Teo reached through the bars with his right hand, over the groove, and took hold of it. The groove was under his foot, where it had been all along.
+The old man's hand had come off his chest. It lay open on the sack, a little way from the bars. With his right foot over the line, Teo reached through the bars and gave his right hand out over the groove, open, and took hold of the old man's with it. The groove was under his foot, where it had been all along.
 
 It took the top joint of Teo's right index. The joint went up onto the cord, one bead more, and the count stopped and began again from the top. It read Teo's name first, the whole length of it, then the boy's, and Eli's, and Doc's, and Seffa's. It read the old man again. It went back down the column to the stone, and the stone was still a blank, and the counter went back into the wall. It had not finished. It would finish at first light.
 
-Open a hand's width, the grille stood. For the one it had taken from, it opened.
+Ajar, the grille stood. For the one it had taken from, it opened.
 
-"It has never taken anything from me in here," the woman said. She did not move to the gap.
+"It has never taken anything from me in here," the woman said. She stayed where she was.
 
-On his knees at the bars, Teo had his hand held out through the gap. The finger was gone. Blood ran down the back of the hand and off the edge of his sleeve. Eli said, "Teo." Teo said, "Right." Eli looked for the finger in the groove and did not see it there. Only a joint, he thought. You would hardly miss a joint. He was ashamed of thinking it, and was not ashamed for long.
+On his knees at the bars, Teo had his hand held out through the gap. The finger was gone. Blood ran down the back of the hand and off the edge of his sleeve. Eli said, "Teo." Teo said, "Right." Eli looked for the finger in the groove and could not see it there. Only a joint, he thought. You would hardly miss a joint. He was ashamed of thinking it, and was not ashamed for long.
 
-Kneeling, Doc tore a strip from the hem of his shirt and wound it round the wrist. He did not touch the stump. "Keep it clean," he said, "and keep it still."
+Kneeling, Doc tore a strip from the hem of his shirt and wound it round the wrist. He kept his hands off the stump. "Keep it clean," he said, "and keep it still."
 
 Her right hand came up.
 
@@ -414,9 +414,9 @@ She tapped the grille bar once with her knuckle.
 
 Laughter came out of Eli, high and wrong. "Well. That's it, isn't it. It's gone back in the wall, and we're— We're—" He looked at Teo's hand, and stopped. "Right."
 
-The room did not agree with him.
+The room disagreed with him.
 
-The old man's breath came ragged, in through the gap in his teeth with a catch at the top of every pull. The grille stood open. The party stood on the far side of it with their hands and their blood. She stayed where she was, with her back to the wall and the knife in her left hand, and did not go to the gap.
+The old man's breath came ragged, in through the gap in his teeth with a catch at the top of every pull. The grille stood open. The party stood on the far side of it with their hands and their blood. She stayed where she was, with her back to the wall and the knife in her left hand, and would not go to the gap.
 
 ---
 
@@ -444,15 +444,15 @@ Between them, Eli and Doc lifted the old man off the sack. He weighed hardly any
 
 "Who."
 
-That one he could not answer. He had his mouth open to say it again, and did not.
+That one he could not answer. He had his mouth open to say it again, and let it close.
 
-The grille opened, wide enough for a man's shoulders, and they went through. The count-house was empty, the arch open, the table with its ledger and its short pencil where they had left them. The corridor did not take them back.
+The grille opened, wide enough for a man's shoulders, and they went through. The count-house was empty, the arch open, the table with its ledger and its short pencil where they had left them. The corridor let them go.
 
-The tall boy stood on the stair where Seffa could see him, and did not move until she moved.
+The tall boy stood on the stair where Seffa could see him, and stayed put until she moved.
 
 At the seam the cold came through the arch from the pit side. It came in on Eli's face like a slap of water. Behind them the warm lay on the stone, and the old man's breath was on the stone too. A catch, and a drag, and a catch.
 
-First through was Teo. The arch went soft at its edges for the length of a step, and then Teo was on the far side with his bound hand against his chest, and the arch was rock again. The boy went through after him, and Seffa, and Doc. Eli said Teo's name at the arch, once, the way you'd call up to somebody on a stair. Teo did not turn round.
+First through was Teo. The arch went soft at its edges for the length of a step, and then Teo was on the far side with his bound hand against his chest, and the arch was rock again. The boy went through after him, and Seffa, and Doc. Eli said Teo's name at the arch, once, the way you'd call up to somebody on a stair. Teo's back stayed to him.
 
 At the threshold, with the old man's weight across his good arm and the bad arm hanging, Eli hitched him higher and put his locked hand flat on the arch.
 
@@ -460,7 +460,7 @@ At the threshold, with the old man's weight across his good arm and the bad arm 
 
 He pushed.
 
-The reach went into the stone, wide, the same as it had at the moths. The rock slackened out toward the edges of the seam, and the reach came back up. Nothing gave. The hand locked on the stone and Eli's face went white, and he did not stop pushing.
+The reach went into the stone, wide, the way it had gone out at the moths in the shed. The rock slackened out toward the edges of the seam, and the reach came back up. Nothing gave. The hand locked on the stone and Eli's face went white, and he kept pushing.
 
 "A name's read only when it's taken through," said the woman. "His never was. He's the blank."
 
@@ -470,7 +470,7 @@ The reach went into the stone, wide, the same as it had at the moths. The rock s
 
 On the arch a tally ticked once, a small dry sound. The old man's weight went heavy, and stayed heavy. Eli's good arm gave under it, and the old man sat down hard on the threshold, on the warm side, with his heels in the dirt and his back to the arch.
 
-The cough started. Eli sat down on the stone beside him and held his own wrists in his lap. "It's— we can—" he said, and did not say what. "We can," he said again. He was not told no.
+The cough started. Eli sat down on the stone beside him and held his own wrists in his lap. "It's— we can—" he said, and left the rest unsaid. "We can," he said again. He was not told no.
 
 The old man looked up. It was the first time he had looked at her with his eyes and not his palm.
 
@@ -490,15 +490,15 @@ Her palm came off him, and she stood up. She stood with the cold on her left and
 
 On the step the cold came round to her left, and the warm stayed on her right, where the cough had been.
 
-Eli got up. Doc had come back to the arch. He got a hand under Eli's good arm and lifted him through, and did not look back.
+Eli got up. Doc had come back to the arch. He got a hand under Eli's good arm and lifted him through, and never looked back.
 
-She was the last through. She did not look back at the arch. From the far side, with her back to it, she said to the seam, in the level voice she used for numbers, "Seven were in. Six come out. One stays."
+She was the last through. She never looked back at the arch. From the far side, with her back to it, she said to the seam, in the level voice she used for numbers, "Seven were in. Six come out. One stays."
 
 ---
 
-They came up at the foot of the pit, under the back wall, with the frost on the ruts and the ladder going up the grey rock. The light over the heaps came down from the top and went on and on. She did not turn her face up to it.
+They came up at the foot of the pit, under the back wall, with the frost on the ruts and the ladder going up the grey rock. The light over the heaps came down from the top and went on and on. She kept her face down from it.
 
-From the horn on its bracket came a hiss as they came over the lip.
+From the horn on its bracket came a hiss as they came over the lip. Then Jon, on the rows' relay, from the rim.
 
 "That's you, then," said Jon. That was all.
 
@@ -514,7 +514,7 @@ At the rail before the bridge the tall boy stopped. He put his good hand on the 
 
 "Where you can see me," said the boy.
 
-Seffa looked at him a long time. She did not put her hand on him, and he did not lift his. The cart on the far bank began to move. Seffa turned and came on across the bridge, empty-handed, her bag knocking at her hip. The tall boy stayed at the rail and did not look round.
+Seffa looked at him a long time. Her hand stayed at her side, and his stayed on the rail. The cart on the far bank began to move. Seffa turned and came on across the bridge. The tall boy stayed at the rail and never looked round.
 
 On the far bank Oskel came down to the cart with his hands in his pockets, and saw the bound hand on the rail, and said nothing about it.
 
