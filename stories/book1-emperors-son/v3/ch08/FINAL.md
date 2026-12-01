@@ -142,7 +142,7 @@ For a long time she held him. Eli talked in a low voice about the lintel, and wh
 
 "You're a saint, Doc," Eli said. Doc gave no answer, and Eli took the silence for modesty.
 
-Eli had got to the last word of the lintel, and read it, and a small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
+Eli read the last word of the lintel aloud, and the count, which had been waiting on the rule, took it. A small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
 
 ---
 
@@ -218,6 +218,8 @@ Eli's good hand went out. Doc looked at it a while, then took his own hand back 
 
 A laugh came out with blood in it. "It'll open. I said it would."
 
+"It's the groove that takes," said Teo, not looking at the hand. "Not the push. You never went over it."
+
 Teo took him by the shoulder and lifted. "Stand up."
 
 "I'm up. I'm fine. I'll keep the reach ready, Teo, for the next lock—"
@@ -270,7 +272,7 @@ Lamps in the wall slots had dimmed while they came down the gallery and had come
 
 On a sack in the middle of the floor the old man sat with his knees drawn up. He was coughing. It was a wet dragging cough that would not stop when it should have, and his whole chest went with it. The gum behind his lips was pale and shining, with four teeth loose in it.
 
-A woman knelt beside him with her palm on his chest. She was thin to the bone, and her hair was tied back with a strip of something. She was not coughing. Her eyes opened, and they were silver in the dark.
+A woman knelt beside him with her palm on his chest. She was thin to the bone, and her hair was tied back with a strip of something. She was not coughing. Her eyes opened, and they were silver in the dark. Five of them had come through the arch. These two had been in here before any of them.
 
 "Don't put a hand on the grille," she said, up to the rail. She said it without any lift in it.
 
@@ -290,13 +292,13 @@ She gave no name and asked for none. Doc had come close to the bars, his hand al
 
 Doc stayed where he was. She looked at his hand. The iron takes only what a hand is giving through it, and Doc's was giving nothing.
 
-"Sitter," she said. "You sit with them and take something off the top, and call it a kindness."
+"Sitter," she said. "You sit with them and draw what they have left off the top, and call it a kindness."
 
 Doc's hand came back through the bars and went into his pocket. He went and stood against the wall with his face shut like a door. Eli heard the word and never asked what it cost.
 
 A cough came up from low in the old man and his knees pulled higher. She laid her palm on his chest over the shirt and shut her eyes. Eli watched her cheeks go in. He watched her throat move once and her mouth shut on it. She turned her face into her sleeve and coughed, hard, one time.
 
-The cuff came away flecked red. She held the sleeve down against her arm. Her palm stayed where it was on his chest. What she had taken from him was still in her hand, and she kept it there.
+The cuff came away flecked red. She held the sleeve down against her arm. Her palm stayed where it was on his chest. Whatever was going through it did not show.
 
 "She's wonderful," Eli said quietly, to Teo. "She's just getting it up for him. Like a nurse. She's got him sorted."
 
@@ -376,7 +378,7 @@ Down the column the count went on, past the last cut name, to the smooth stone a
 
 "Where does it run," said Teo, through the bars. He made no question of it.
 
-"Before the blank," she said. "Across the groove, before it reads the last one. Cross it and it starts over from the top, with the one who crossed first."
+"Before the blank," she said. "Across the groove, before it reads the last one. Cross it and it starts over from the top, with the one who crossed first. That was the boy, in the count-house."
 
 "What does it cost?"
 
@@ -392,9 +394,9 @@ Teo looked at the old man. The old man had his eyes shut and his palm on his own
 
 The old man's hand had come off his chest. It lay open on the sack, a little way from the bars. With his right foot over the line, Teo reached through the bars and gave his right hand out over the groove, open, and took hold of the old man's with it. The groove was under his foot, where it had been all along.
 
-It took the top joint of Teo's right index. The joint went up onto the cord, one bead more, and the count stopped and began again from the top. It read Teo's name first, the whole length of it, then the boy's, and Eli's, and Doc's, and Seffa's. It read the old man again. It went back down the column to the stone, and the stone was still a blank, and the counter went back into the wall. It had not finished. It would finish at first light.
+It took the top joint of Teo's right index. The joint went up onto the cord, one bead more, and the count stopped and began again from the top. It read the boy's name first, the whole length of it, then Teo's, and Eli's, and Doc's, and Seffa's. It read the old man again. It went back down the column to the stone, and the stone was still a blank, and the counter went back into the wall. It had not finished. "It finishes at first light," she said, to the bars. She had counted it before.
 
-Ajar, the grille stood. For the one it had taken from, it opened.
+Ajar, the grille stood. It keeps a count of what it has taken, and for the one it has taken from, it opened.
 
 "It has never taken anything from me in here," the woman said. She stayed where she was.
 
@@ -462,7 +464,7 @@ He pushed.
 
 The reach went into the stone, wide, the way it had gone out at the moths in the shed. The rock slackened out toward the edges of the seam, and the reach came back up. Nothing gave. The hand locked on the stone and Eli's face went white, and he kept pushing.
 
-"A name's read only when it's taken through," said the woman. "His never was. He's the blank."
+"A name's read only when it's taken through," said the woman. "His never was. He came in without a name cut, so there was nothing to take through. He's the blank."
 
 "He's not—"
 
@@ -506,7 +508,7 @@ From the horn on its bracket came a hiss as they came over the lip. Then Jon, on
 
 She turned her back to the horn.
 
-Down off the pit the lane ran toward the bridge over the cut on Ithe. Across the water Oskel was on the far bank with the cart he had brought down from four, and the men who had come with him, and they had been told to wait, and were waiting.
+Down off the pit the lane ran toward the bridge over the cut on Ithe. Across the water Oskel was on the far bank with the cart he had brought down from four, and the men who had come with him.
 
 At the rail before the bridge the tall boy stopped. He put his good hand on the rail. Seffa stopped with him. The others went on a step and stopped too.
 
