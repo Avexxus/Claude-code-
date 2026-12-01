@@ -142,7 +142,7 @@ For a long time she held him. Eli talked in a low voice about the lintel, and wh
 
 "You're a saint, Doc," Eli said. Doc gave no answer, and Eli took the silence for modesty.
 
-A small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
+Eli had got to the last word of the lintel, and read it, and a small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
 
 ---
 
