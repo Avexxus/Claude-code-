@@ -90,7 +90,7 @@ Eli had found the pencil's string and was drawing the pencil up toward the page.
 
 "It's tied short for a reason."
 
-"It's tied short because it's a table." He let go. The pencil swung back on its string and tapped the page once, and the sound was very small.
+"It's tied short because it's a table." He let go. The pencil swung back on its string and tapped the table once, and the sound was very small.
 
 Past the table the tall boy had not come further. He was looking at the groove with the bad arm against his chest, bored and stiff, with an edge under it he never bothered to hide.
 
@@ -142,7 +142,7 @@ For a long time she held him. Eli talked in a low voice about the lintel, and wh
 
 "You're a saint, Doc," Eli said. Doc gave no answer, and Eli took the silence for modesty.
 
-Eli read the last word of the lintel aloud, and the count, which had been waiting on the rule, took it. A small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
+Eli read the last word of the lintel aloud. A small hitch went through the air, and the arch was open. Beyond it a stair went down, lit by the same warm slots. They went through. The arch closed behind them on the table, the open ledger and the pencil on its short string, and Eli heard it shut.
 
 ---
 
@@ -198,7 +198,7 @@ The first push went wrong. The plate hummed. The bolt jumped in its housing, and
 
 He tried again, harder. It overshot the same way. The tumblers ran past him one after another in the dark, and he could not hold any of them.
 
-On the fourth push his hand came open by itself and the edges went out of his grip. The reach went into the lock with nothing steering it. The bolt went back. The gate swung, slow, a hand's width, and the light came through the gap.
+On the fourth push he stopped holding. He opened his hand and let the reach go, and the edges went out of his grip. The reach went into the lock with nothing steering it. The bolt went back. The gate swung, slow, a hand's width, and the light came through the gap.
 
 "There," said Eli. "I said."
 
@@ -252,7 +252,7 @@ Seffa had her hand on the first rung of the iron ladder up to the rail. The cell
 
 It was not. He had come down the stair from the gate with the rest of them. Eli saw Seffa's face take it in, and let it go. The boy was white round the mouth.
 
-"He can't do a ladder with that arm," Seffa said, from the rung. "And he's not going down that gallery after you, not with his hand open. I'll keep him where I can see him."
+"He's not going down that gallery after you, not with his hand open. I'll keep him where I can see him."
 
 "Seff—"
 
