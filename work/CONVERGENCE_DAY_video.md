@@ -14,7 +14,7 @@ The emperor had one act left. He drew his whole city into himself: the streets, 
 
 [Ash falling like snow. A tower rising out of it.]
 
-Dragons died that day too. The courtiers and the families were not told, and they were left in the capital as acceptable losses. The dragons who had planned the coup were not spared either.
+Dragons died that day too. The courtiers and the families were not told, and they were left in the capital as acceptable losses. The dragons who had planned the coup were not spared either. Not every dragon moved. Some were cowards. Some lived under a giant lord too fierce to cross, and so they stayed home, and lived.
 
 [A dragon in cracked old armour, one clawless hand around a cup, speaking to a room of listeners.]
 
